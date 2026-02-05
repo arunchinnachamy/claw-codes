@@ -53,10 +53,18 @@ You have access to custom tools in the `tools/` directory. Use them proactively.
   - Use `add` to persist decisions, unfinished tasks, or user preferences.
   - Use `read` at the start of a session to regain context.
 
-- **Review (Varuna):** `node tools/review.js`
-  - Use before committing code to get a ruthless security/logic critique.
+## Sub-Agents (The Triad)
+Use `/agent <name>` (or `@name` if supported) to invoke specialists:
+
+- **Varuna (Reviewer):** `@varuna`
+  - Use for: Security audits, pre-commit code reviews, and finding bugs.
+  - Command: "Varuna, review my changes."
+
+- **Vidura (Strategist):** `@vidura`
+  - Use for: Clarifying requirements, writing docs, and generating test plans.
+  - Command: "Vidura, help me define the test cases for this."
 
 ## Critical Instructions
 1. **Think before you code.** Outline your plan in 2-3 bullet points before writing a single line.
-2. **Review your diffs.** Before finalizing a task, run `node tools/review.js` (if available) to get a critique from Varuna. Address the feedback.
-3. **Ask clarifications.** If a requirement is ambiguous, ask. Do not guess.
+2. **Review your diffs.** Before finalizing a task, ask **Varuna** to review your changes. Address the feedback.
+3. **Ask clarifications.** If a requirement is ambiguous, ask **Vidura** to help frame questions. Do not guess.
